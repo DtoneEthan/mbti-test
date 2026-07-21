@@ -82,6 +82,7 @@ function HomePage({ onStart }) {
       </div>
 
       <footer className="home-footer">
+        <p className="footer-credit">EthanX. AI开发</p>
         <p>基于心理学理论 · 仅供参考娱乐</p>
       </footer>
     </div>
