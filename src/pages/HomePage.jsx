@@ -12,6 +12,7 @@ function HomePage({ onStart }) {
           <div className="hero-badge">MBTI Personality Test</div>
           <h1 className="hero-title">
             发现你的<span className="gradient-text">人格密码</span>
+            <span className="hero-subtitle-line">根据测试结果推荐书籍</span>
           </h1>
           <p className="hero-subtitle">
             基于荣格心理学理论，通过60道精心设计的题目，<br />
